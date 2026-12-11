@@ -131,7 +131,7 @@ const CV_DATA = {
     { name: "QSS WorkPulse", detail: "React productivity tracker with sign-off flow, invoice report and pace forecast", link: "" },
     { name: "Youth KeY Series App", detail: "Live youth-focused mobile app built with Django and Flutter", link: "" },
     { name: "Book Management System", detail: "CRUD system for book records with database design and backend logic", link: "github.com/MargretDaniela/BOOK-MGT-SYSTEM" },
-    { name: "Personal Portfolio", detail: "Developer portfolio showcasing projects, skills and experience", link: "github.com/MargretDaniela" },
+    { name: "Personal Portfolio", detail: "Developer portfolio showcasing projects, skills and experience", link: "updated-danielas-portfolio.vercel.app" },
   ],
   education: [
     {

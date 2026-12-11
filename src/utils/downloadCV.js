@@ -363,7 +363,7 @@ export function downloadCV() {
         <div class="proj-row"><div><div class="proj-name">QSS WorkPulse</div></div><div class="proj-detail">React productivity tracker with sign-off flow, invoice report and pace forecast</div></div>
         <div class="proj-row"><div><div class="proj-name">Youth KeY Series App</div></div><div class="proj-detail">Live youth-focused mobile app built with Django and Flutter</div></div>
         <div class="proj-row"><div><div class="proj-name">Book Management System</div><span class="proj-link">github.com/MargretDaniela</span></div><div class="proj-detail">CRUD system for book records with database design and backend logic</div></div>
-        <div class="proj-row"><div><div class="proj-name">Personal Portfolio</div><span class="proj-link">github.com/MargretDaniela</span></div><div class="proj-detail">Developer portfolio showcasing projects, skills and experience</div></div>
+        <div class="proj-row"><div><div class="proj-name">Personal Portfolio</div><span class="proj-link">updated-danielas-portfolio.vercel.app</span></div><div class="proj-detail">Developer portfolio showcasing projects, skills and experience</div></div>
       </div>
 
       <div class="section">

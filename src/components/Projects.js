@@ -83,7 +83,7 @@ const projects = [
       "This portfolio designed and built with React showcasing my projects, skills, and journey as a developer.",
     img: MyPortfolio,
     tags: ["React", "Design", "Open Source"],
-    link: "https://github.com/MargretDaniela",
+    link: "https://updated-danielas-portfolio.vercel.app/",
   },
 ];
 
