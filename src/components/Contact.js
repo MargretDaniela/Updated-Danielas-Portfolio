@@ -59,15 +59,12 @@ const Contact = () => {
 
               <ul className="cic-list">
                 <li>
-                  <span className="cic-icon">📍</span>
                   <span>Kampala, Uganda (remote-friendly)</span>
                 </li>
                 <li>
-                  <span className="cic-icon">📱</span>
                   <a href="tel:+256767724297">+256 767 724 297</a>
                 </li>
                 <li>
-                  <span className="cic-icon">✉️</span>
                   <a href="mailto:danielamargret6@gmail.com">danielamargret6@gmail.com</a>
                 </li>
               </ul>

@@ -501,7 +501,7 @@ const CV = () => {
             ← Back to Portfolio
           </Link>
           <button className="cv-dl-btn" onClick={handleDownload}>
-            ⬇ Download PDF
+            Download CV
           </button>
         </div>
 
@@ -512,16 +512,16 @@ const CV = () => {
             <h1 className="cv-name">{CV_DATA.name}</h1>
             <p className="cv-title-line">{CV_DATA.title}</p>
             <div className="cv-contact-row">
-              <span className="cv-contact-item">📍 {CV_DATA.contact.location}</span>
-              <span className="cv-contact-item">📱 {CV_DATA.contact.phone}</span>
+              <span className="cv-contact-item">{CV_DATA.contact.location}</span>
+              <span className="cv-contact-item">{CV_DATA.contact.phone}</span>
               <span className="cv-contact-item">
-                ✉️ <a href={`mailto:${CV_DATA.contact.email}`}>{CV_DATA.contact.email}</a>
+                <a href={`mailto:${CV_DATA.contact.email}`}>{CV_DATA.contact.email}</a>
               </span>
               <span className="cv-contact-item">
-                💻 <a href={`https://${CV_DATA.contact.github}`} target="_blank" rel="noreferrer">{CV_DATA.contact.github}</a>
+                <a href={`https://${CV_DATA.contact.github}`} target="_blank" rel="noreferrer">{CV_DATA.contact.github}</a>
               </span>
               <span className="cv-contact-item">
-                🔗 <a href={`https://${CV_DATA.contact.linkedin}`} target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href={`${CV_DATA.contact.linkedin}`} target="_blank" rel="noreferrer">LinkedIn</a>
               </span>
             </div>
           </div>

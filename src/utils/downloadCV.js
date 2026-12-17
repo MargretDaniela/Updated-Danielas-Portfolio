@@ -239,11 +239,11 @@ export function downloadCV() {
     <div class="cv-name">Nyaburu Margret Daniela</div>
     <div class="cv-title">Web Designer &amp; Full Stack Developer</div>
     <div class="cv-contacts">
-      <span class="cv-contact">&#128205; Kitintale, Kampala, Uganda</span>
-      <span class="cv-contact">&#128241; +256 767 724 297</span>
-      <span class="cv-contact">&#9993; <a href="mailto:danielamargret6@gmail.com">danielamargret6@gmail.com</a></span>
-      <span class="cv-contact">&#128187; <a href="https://github.com/MargretDaniela">github.com/MargretDaniela</a></span>
-      <span class="cv-contact">&#128279; <a href="https://www.linkedin.com/in/margret-daniela-613ab5336/">LinkedIn</a></span>
+      <span class="cv-contact">Kitintale, Kampala, Uganda</span>
+      <span class="cv-contact">+256 767 724 297</span>
+      <span class="cv-contact"><a href="mailto:danielamargret6@gmail.com">danielamargret6@gmail.com</a></span>
+      <span class="cv-contact"><a href="https://github.com/MargretDaniela">github.com/MargretDaniela</a></span>
+      <span class="cv-contact"><a href="https://www.linkedin.com/in/margret-daniela-613ab5336/">LinkedIn</a></span>
     </div>
   </div>
 

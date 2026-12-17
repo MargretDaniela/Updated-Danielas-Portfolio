@@ -189,7 +189,7 @@ const Home = () => {
 
       {/* ── FOOTER ── */}
       <footer className="site-footer">
-        <p>© {new Date().getFullYear()} Nyaburu Margret Daniela · Made with ♥ in Kampala</p>
+        <p>© {new Date().getFullYear()} Nyaburu Margret Daniela · Made with love in Kampala</p>
       </footer>
 
       <style>{`

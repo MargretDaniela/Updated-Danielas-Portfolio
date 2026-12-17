@@ -267,7 +267,7 @@ const Navbar = () => {
               {mode === "dark" ? "☀️" : "🌙"}
             </button>
             <button className="dp-cv-btn" onClick={downloadCV}>
-              ⬇ Download CV
+              Download CV
             </button>
             <button
               className={`dp-hamburger ${menuOpen ? "is-open" : ""}`}
@@ -296,7 +296,7 @@ const Navbar = () => {
               style={{ transitionDelay: menuOpen ? `${NAV_LINKS.length * 0.05}s` : "0s" }}
               onClick={downloadCV}
             >
-              ⬇ Download CV
+              Download CV
             </button>
             <button
               onClick={toggleTheme}
