@@ -70,10 +70,10 @@ const Typewriter = ({ phrases }) => {
 const TECH_BADGES = ["React", "Next.js", "Django", "Flutter", "Flask", "Laravel", "Figma"];
 
 const STATS = [
-  { icon: "💼", value: 4, suffix: "+", label: "Live Projects" },
-  { icon: "⚡", value: 3, suffix: "+", label: "Years Coding" },
-  { icon: "🏆", value: 4, suffix: "+", label: "Live Products" },
-  { icon: "🌍", value: 100, suffix: "%", label: "Client Satisfaction" },
+  { value: 4, suffix: "+", label: "Live Projects" },
+  { value: 3, suffix: "+", label: "Years Coding" },
+  { value: 4, suffix: "+", label: "Live Products" },
+  { value: 100, suffix: "%", label: "Client Satisfaction" },
 ];
 
 const Home = () => {
@@ -172,7 +172,6 @@ const Home = () => {
         <div className="stats-inner">
           {STATS.map((s) => (
             <div key={s.label} className="stat-item">
-              <span className="stat-icon">{s.icon}</span>
               <span className="stat-num">
                 <Counter target={s.value} suffix={s.suffix} />
               </span>
@@ -445,7 +444,6 @@ const Home = () => {
           align-items: center; gap: 4px;
           min-width: 120px;
         }
-        .stat-icon { font-size: 1.6rem; }
         .stat-num {
           font-family: ${fonts.display};
           font-size: 2.2rem; font-weight: 700;

@@ -21,31 +21,26 @@ const timeline = [
     period: "Nov 2025 to Jan 2026",
     role: "Web Developer",
     org: "West Nile Education Trust Fund",
-    icon: "🌍",
   },
   {
     period: "Mar to Aug 2025",
     role: "Full Stack Developer",
     org: "Asili Yamama Generation Care",
-    icon: "💻",
   },
   {
     period: "2025",
     role: "Full Stack Developer",
     org: "Nutriblend Haven (Rasmus Pharmaceuticals)",
-    icon: "⚕️",
   },
   {
     period: "2025",
     role: "App Dev Contributor",
     org: "Youth KeY Series App",
-    icon: "📱",
   },
   {
     period: "2025",
     role: "Team Contributor",
     org: "QSS WorkPulse (React)",
-    icon: "⚡",
   },
 ];
 
@@ -128,7 +123,6 @@ const About = () => {
               className="tl-item"
               style={{ animationDelay: `${i * 0.1}s` }}
             >
-              <div className="tl-icon">{item.icon}</div>
               <div className="tl-body">
                 <span className="tl-period">{item.period}</span>
                 <strong className="tl-role">{item.role}</strong>
@@ -294,16 +288,6 @@ const About = () => {
           border-radius: 50%;
           background: ${colors.coffee};
           border: 2px solid ${colors.cream};
-        }
-
-        .tl-icon {
-          font-size: 1.3rem;
-          flex-shrink: 0;
-          width: 36px; height: 36px;
-          display: flex; align-items: center; justify-content: center;
-          background: ${colors.oat};
-          border: 1px solid ${colors.oatDeep};
-          border-radius: 8px;
         }
 
         .tl-body {

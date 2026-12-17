@@ -5,63 +5,56 @@ import { useTheme } from "../context/ThemeContext";
 
 /* skill bars shown prominently (like the CodeCraft reference) */
 const topSkills = [
-  { name: "HTML5 / CSS3",   pct: 92, icon: "🎨" },
-  { name: "JavaScript",     pct: 85, icon: "⚡" },
-  { name: "React",          pct: 82, icon: "⚛️" },
-  { name: "Python / Django",pct: 88, icon: "🐍" },
-  { name: "Next.js",        pct: 75, icon: "▲" },
-  { name: "Flutter / Dart", pct: 72, icon: "📱" },
-  { name: "SQL / MySQL",    pct: 80, icon: "🗄️" },
-  { name: "Figma / UI/UX",  pct: 78, icon: "🖌️" },
+  { name: "HTML5 / CSS3",    pct: 92 },
+  { name: "JavaScript",      pct: 85 },
+  { name: "React",           pct: 82 },
+  { name: "Python / Django", pct: 88 },
+  { name: "Next.js",         pct: 75 },
+  { name: "Flutter / Dart",  pct: 72 },
+  { name: "SQL / MySQL",     pct: 80 },
+  { name: "Figma / UI/UX",   pct: 78 },
 ];
 
 const skillGroups = [
   {
     title: "Frontend",
-    icon: "🎨",
     skills: ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Tailwind CSS", "Bootstrap"],
   },
   {
     title: "Backend",
-    icon: "⚙️",
     skills: ["Python", "Flask", "Django", "Laravel", "REST APIs", "CLI Development"],
   },
   {
     title: "Mobile",
-    icon: "📱",
     skills: ["Flutter", "Dart"],
   },
   {
     title: "Databases",
-    icon: "🗄️",
     skills: ["MySQL", "PostgreSQL", "SQL", "XAMPP", "Database Design"],
   },
   {
     title: "Design & Tools",
-    icon: "🛠️",
     skills: ["Figma", "Adobe Illustrator", "Canva", "Git", "GitHub", "WordPress (CMS)"],
   },
   {
     title: "Data & Research",
-    icon: "📊",
     skills: ["Data Science", "Research Methods", "Machine Learning (basics)", "Mathematical Computing"],
   },
 ];
 
 const softSkills = [
-  { icon: "🤝", label: "Teamwork" },
-  { icon: "🧠", label: "Problem-Solving" },
-  { icon: "🌱", label: "Adaptability" },
-  { icon: "⏳", label: "Time Management" },
-  { icon: "⭐", label: "Leadership" },
-  { icon: "✍️", label: "Communication" },
+  { label: "Teamwork" },
+  { label: "Problem-Solving" },
+  { label: "Adaptability" },
+  { label: "Time Management" },
+  { label: "Leadership" },
+  { label: "Communication" },
 ];
 
 /* animated bar */
-const SkillBar = ({ name, pct, icon, animate, colors }) => (
+const SkillBar = ({ name, pct, animate, colors }) => (
   <div className="sbar-row">
     <div className="sbar-top">
-      <span className="sbar-icon">{icon}</span>
       <span className="sbar-name">{name}</span>
       <span className="sbar-pct">{pct}%</span>
     </div>
@@ -149,7 +142,6 @@ const Skills = () => {
           display: flex; align-items: center; gap: 8px;
           margin-bottom: 6px;
         }
-        .sbar-icon { font-size: 1rem; }
         .sbar-name {
           flex: 1;
           font-family: ${fonts.body};
@@ -195,13 +187,6 @@ const Skills = () => {
         .skill-card-header {
           display: flex; align-items: center; gap: 0.75rem;
           margin-bottom: 1rem;
-        }
-        .skill-card-icon {
-          font-size: 1.3rem;
-          width: 40px; height: 40px;
-          display: flex; align-items: center; justify-content: center;
-          background: ${colors.oat};
-          border-radius: 10px;
         }
         .skill-card-title {
           color: ${colors.espresso};
@@ -255,7 +240,6 @@ const Skills = () => {
           box-shadow: 0 10px 22px rgba(62,42,30,0.12);
           border-color: ${colors.caramel};
         }
-        .soft-icon { font-size: 1.6rem; }
         .soft-label {
           font-size: 0.84rem;
           color: ${colors.espresso};
@@ -306,7 +290,6 @@ const Skills = () => {
             <Col md={6} lg={4} key={group.title}>
               <div className="skill-card" style={{ "--d": `${i * 0.08}s` }}>
                 <div className="skill-card-header">
-                  <span className="skill-card-icon">{group.icon}</span>
                   <h4 className="skill-card-title">{group.title}</h4>
                 </div>
                 <div className="skill-pills">
@@ -325,7 +308,6 @@ const Skills = () => {
           {softSkills.map((s, i) => (
             <Col xs={4} md={2} key={s.label}>
               <div className="soft-chip" style={{ "--d": `${0.4 + i * 0.07}s` }}>
-                <span className="soft-icon">{s.icon}</span>
                 <span className="soft-label">{s.label}</span>
               </div>
             </Col>
